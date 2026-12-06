@@ -1,0 +1,9 @@
+name: ai-from-scratch
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - python-graphviz
+  - pip
+  - pip:
+      - -r requirements.txt
